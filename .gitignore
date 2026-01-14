@@ -1,0 +1,85 @@
+# ==========================================
+# Global / OS / IDE
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+*.tmp
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+
+# ==========================================
+# Spring Boot / Maven
+# ==========================================
+target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.factorypath
+bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ==========================================
+# Flutter
+# ==========================================
+# Build artifacts
+build/
+**/build/
+
+# Dart tool files
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+
+# Flutter plugins
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android-specific (Flutter)
+**/android/local.properties
+**/android/key.properties
+**/android/.gradle/
+**/android/app/build/
+
+# iOS-specific (Flutter)
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Visual Studio Code (Flutter specific, though .vscode is already globally ignored above)
+# .vscode/
+
+# Symbolication
+app.*.symbols
+
+# Obfuscation
+app.*.map.json
